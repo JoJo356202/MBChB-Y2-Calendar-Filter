@@ -190,6 +190,10 @@ The tool recognises these patterns in event titles:
 - Compatible with all modern web browsers
 - File processing happens locally for privacy
 
+## Contributions
+
+Favicon created with: [Favicon.cc](https://www.favicon.cc/)
+
 ## Contributing
 
 Found a bug or have a suggestion? Feel free to:
@@ -208,6 +212,9 @@ Found a bug or have a suggestion? Feel free to:
 ### v1.1
 - Fixed issue with missing class
 - Restore button to add back incorrectly removed events
+
+### v1.2
+- Add a favicon to the site
 
 ---
 
